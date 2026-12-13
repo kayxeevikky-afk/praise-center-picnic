@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for the Praise Center Picnic Party 2026. A day of fun, love and connection.">
+  <meta name="theme-color" content="#102b22">
+
+  <title>Praise Center Picnic Party 2026</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <img
+        src="images/praise-center-logo.jpg"
+        alt="Praise Center Logo"
+        class="church-logo"
+      >
+
+      <span class="brand-text">
+        <strong>PRAISE CENTER</strong>
+        <small>COMMUNITY & FELLOWSHIP</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#details">Event Details</a>
+      <a href="#register" class="nav-button">Register Now</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">PRAISE CENTER PRESENTS</span>
+
+        <h1>
+          Picnic Party
+          <span>2026</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          A Day of Fun, Love, Laughter and Connection.
+        </p>
+
+        <p class="hero-description">
+          Come together, relax, share beautiful moments and
+          create unforgettable memories with family and friends.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#register" class="primary-button">
+            Secure Your Spot
+          </a>
+          <a href="#details" class="secondary-button">
+            Explore Event
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span>27 DECEMBER 2026</span>
+          <span>•</span>
+          <span>10:00 AM</span>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-overlay">
+          <span>ONE DAY.</span>
+          <strong>ENDLESS MEMORIES.</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <span class="eyebrow">LET'S COME TOGETHER</span>
+        <h2>More Than Just a Picnic</h2>
+        <p>
+          It's an opportunity to connect, celebrate friendship,
+          enjoy good food and strengthen our community.
+        </p>
+      </div>
+    </section>
+
+    <!-- Event Details -->
+    <section class="section details-section" id="details">
+      <div class="section-heading">
+        <span class="eyebrow">SAVE THE DATE</span>
+        <h2>Event Information</h2>
+      </div>
+
+      <div class="details-grid">
+        <article class="detail-card">
+          <span class="detail-icon">📅</span>
+          <h3>Date</h3>
+          <p>27 December 2026</p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-icon">⏰</span>
+          <h3>Time</h3>
+          <p>10:00 AM</p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-icon">📍</span>
+          <h3>Venue</h3>
+          <p>Adet, Soka</p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-icon">🎟️</span>
+          <h3>Registration Fee</h3>
+          <p>₦5,000 per person</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Registration -->
+    <section class="section registration-section" id="register">
+      <div class="section-heading">
+        <span class="eyebrow">BE PART OF IT</span>
+        <h2>Register for the Picnic</h2>
+        <p>
+          Complete the form below to reserve your place.
+        </p>
+      </div>
+
+      <form id="registrationForm">
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="full_name"
+              placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number *</label>
+            <input type="tel" id="phone" name="phone"
+              placeholder="e.g. 08012345678" required>
+          </div>
+
+          <div class="form-group">
+            <label for="ageRange">Age Range *</label>
+            <select id="ageRange" name="age_range" required>
+              <option value="">Select age range</option>
+              <option>Under 18</option>
+              <option>18–25</option>
+              <option>26–35</option>
+              <option>36–45</option>
+              <option>46–60</option>
+              <option>Above 60</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="gender">Gender *</label>
+            <select id="gender" name="gender" required>
+              <option value="">Select gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="guestCount">Number of People Attending *</label>
+            <input type="number" id="guestCount" name="guest_count"
+              min="1" max="30" value="1" required>
+            <small>Include yourself in the total.</small>
+          </div>
+
+          <div class="form-group">
+            <label for="locationArea">Your Location / Area *</label>
+            <input type="text" id="locationArea" name="location_area"
+              placeholder="Enter your area" required>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="companions">Names of Other Attendees</label>
+            <textarea id="companions" name="companion_names"
+              placeholder="Enter companion names, one per line"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="foodPreference">Food Preference *</label>
+            <select id="foodPreference" name="food_preference" required>
+              <option value="">Choose preference</option>
+              <option>Rice & Chicken</option>
+              <option>Small Chops</option>
+              <option>Shawarma</option>
+              <option>I will eat anything</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="allergies">Food Allergies</label>
+            <input type="text" id="allergies" name="food_allergies"
+              placeholder="Mention any food allergies">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="transport">Transport Preference *</label>
+            <select id="transport" name="transport_preference" required>
+              <option value="">Select transport option</option>
+              <option>I need transport</option>
+              <option>I will arrange my own transport</option>
+              <option>I have a car and can carry people</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="payment-summary">
+          <h3>Registration Summary</h3>
+          <div class="summary-line">
+            <span>Price per person</span>
+            <strong>₦5,000</strong>
+          </div>
+          <div class="summary-line">
+            <span>Number of people</span>
+            <strong id="displayGuests">1</strong>
+          </div>
+          <div class="summary-total">
+            <span>Total Amount</span>
+            <strong id="totalAmount">₦5,000</strong>
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="paymentMethod">Payment Method *</label>
+          <select id="paymentMethod" name="payment_method" required>
+            <option value="">Select payment method</option>
+            <option>Bank Transfer</option>
+            <option>OPay</option>
+            <option>PalmPay</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="paymentEvidence">Payment Evidence *</label>
+          <input type="file" id="paymentEvidence"
+            accept="image/jpeg,image/png,image/webp,application/pdf"
+            required>
+          <small>Upload your payment receipt as an image or PDF. Maximum 5MB.</small>
+        </div>
+
+        <button type="submit" class="primary-button submit-button">
+          Submit Registration
+        </button>
+
+        <p id="formMessage" class="form-message" role="status"></p>
+
+      </form>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section">
+      <span class="eyebrow">NEED HELP?</span>
+      <h2>We're Here for You</h2>
+      <p>Contact the event registration team for assistance.</p>
+      <a href="https://wa.me/2348069288358" class="primary-button">
+        Contact Event Team on WhatsApp
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <strong>PRAISE CENTER</strong>
+    <p>Making memories. Building connections.</p>
+    <p class="powered">Website Powered by <strong>VisionWave</strong></p>
+    <small>© 2026 Praise Center. All rights reserved.</small>
+  </footer>
+
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
