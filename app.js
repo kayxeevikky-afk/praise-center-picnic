@@ -134,3 +134,19 @@ form.addEventListener("submit", async (event) => {
 updateTotal();
 
 console.log("Praise Center registration form is ready.");
+
+
+// Copy the official bank account number for easy payment.
+const copyAccountButton = document.getElementById("copyAccountButton");
+if (copyAccountButton) {
+  copyAccountButton.addEventListener("click", async () => {
+    const accountNumber = document.getElementById("bankAccountNumber").textContent.trim();
+    const feedback = document.getElementById("copyAccountMessage");
+    try {
+      await navigator.clipboard.writeText(accountNumber);
+      feedback.textContent = "Account number copied.";
+    } catch (_) {
+      feedback.textContent = "Please copy the account number: " + accountNumber;
+    }
+  });
+}

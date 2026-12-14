@@ -1155,3 +1155,7 @@ footer .powered strong {
     text-align: center;
   }
 }
+
+
+/* BANK TRANSFER DETAILS */
+.bank-payment-card{max-width:850px;margin:0 auto 28px;padding:28px;border-radius:20px;background:#102b22;color:#fff;box-shadow:0 16px 40px rgba(16,43,34,.14)}.bank-payment-card h3{font-family:'Playfair Display',serif;font-size:27px;margin:10px 0;color:#fff}.bank-hint{color:#d9e5dc;line-height:1.6}.bank-detail-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16)}.bank-detail-row span{color:#d9e5dc}.bank-detail-row strong{color:#fff;text-align:right}.account-row strong{font-size:22px;letter-spacing:1px;color:#e7c878}.copy-account-button{margin-top:18px;padding:13px 20px;border:0;border-radius:30px;background:#e7c878;color:#102b22;font-weight:800;cursor:pointer}.copy-account-message{min-height:20px;color:#e7c878}.admin-entry-link{display:inline-block;margin-top:12px;color:#e7c878;text-decoration:none}@media(max-width:600px){.bank-payment-card{padding:20px}.bank-detail-row{align-items:flex-start;flex-direction:column;gap:5px}.bank-detail-row strong{text-align:left}}
